@@ -1,2 +1,3 @@
-# ## # Cruise JavaScript plugin
+### Cruise JavaScript Plugin
+
 
