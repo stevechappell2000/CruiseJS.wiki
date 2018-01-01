@@ -1,3 +1,5 @@
+[Plugin Basics](https://github.com/stevechappell2000/cruise/wiki/Plugin-Basics)
+
 ### Cruise JavaScript Plugin
 
 The CruiseJS plugin runs a Java 8 Nashorn server side script engine. Commands sent to this plugin run on the server and return a JSON response. The Plugin provides access to the Cruise SessionObject and the Cruise Service object. 
