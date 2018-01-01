@@ -28,7 +28,13 @@ The CruiseJS plugin runs a Java 8 Nashorn server side script engine. Commands se
                 "pluginName": "CruiseJS",
                 "action": "RunScript",
                 "service": "scriptInsert",
-                "Script": "var ser = cruSession.getService(\"insertCustomers\");\nfor(var i=0;i<2000;i++){ \n   ser.Parameter('CUSTOMERINDEX','XXXX1:000000000000'+i);\n   ser.Parameter('FIRSTNAME','FirstName'+i);\n   ser.Parameter('LASTNAME','LastNameName'+i);\n   print('XXXX1:000000000000'+i);\n   cruSession.goService(ser,true,true);\n}"
+                "Script": "var ser = cruSession.getService(\"insertCustomers\");
+                           for(var i=0;i<2000;i++){ 
+                              ser.Parameter('CUSTOMERINDEX','XXXX1:000000000000'+i);
+                              ser.Parameter('FIRSTNAME','FirstName'+i);
+                              ser.Parameter('LASTNAME','LastNameName'+i);
+                              cruSession.goService(ser,true,true);
+                           }"
             }
         },
         {
